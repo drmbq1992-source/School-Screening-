@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة تنزيل مرفقات برنامج الفحص الاستكشافي</title>
+    <!-- استدعاء خط Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- استدعاء Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        'health-primary': '#2C4284',
+                        'health-accent': '#eef2ff',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <header class="w-full bg-[#2C4284] text-white shadow-xl border-b-4 border-white/20">
+        <div class="max-w-7xl mx-auto px-4 py-3 relative flex flex-col lg:flex-row items-center justify-between gap-4 min-h-[85px]">
+            
+            <div class="flex items-center w-full lg:w-auto justify-center lg:justify-start relative z-10">
+                <!-- تم إزالة الصورة وتوحيد مقاسات الخطوط -->
+                <div class="flex flex-col items-center lg:items-start text-right bg-white/10 px-4 py-1.5 rounded-lg shadow-sm border border-white/10">
+                    <span class="font-bold text-[11px]">تجمع الأحساء الصحي</span>
+                    <div class="w-full h-px bg-white/20 my-0.5"></div>
+                    <span class="font-medium text-[9px] text-health-accent opacity-90">شركة الصحة القابضة</span>
+                </div>
+            </div>
+
+            <!-- العنوان في المنتصف تماماً (تم فصله هندسياً ليصبح بالمنتصف المطلق) -->
+            <div class="w-full lg:absolute lg:inset-x-0 lg:top-1/2 lg:-translate-y-1/2 flex flex-col items-center justify-center text-center px-2 z-0 mt-2 lg:mt-0">
+                <!-- العنوان الرئيسي في سطر واحد -->
+                <h1 class="text-sm sm:text-base md:text-lg font-extrabold mb-1.5 drop-shadow-md text-transparent bg-clip-text bg-gradient-to-l from-white to-health-accent whitespace-nowrap truncate max-w-full">
+                    برامج الفحص الاستكشافي وإدارة الحالات
+                </h1>
+                <!-- العنوان الفرعي -->
+                <h2 class="inline-block bg-black/15 rounded-full px-4 py-1 text-[9px] sm:text-[10px] font-medium text-health-accent backdrop-blur-sm border border-white/10">
+                    صفحة تنزيل ملفات وأدلة الفرق المنفذة
+                </h2>
+            </div>
+
+            <div class="flex flex-col items-center lg:items-end w-full lg:w-auto gap-2 relative z-10 mt-2 lg:mt-0">
+                <!-- نصوص الشعارات اليسرى -->
+                <div class="flex items-center gap-4 bg-white/10 px-4 py-1.5 rounded-lg shadow-sm border border-white/10">
+                    <div class="flex items-center">
+                        <span class="font-bold text-[11px]">وقاية</span>
+                    </div>
+                    <div class="w-px h-3 bg-white/30"></div>
+                    <div class="flex items-center">
+                        <span class="font-bold text-[11px]">وزارة الصحة</span>
+                    </div>
+                </div>
+
+                <!-- معلومات المشرف بخط صغير جداً -->
+                <div class="flex items-center opacity-80">
+                    <p class="text-[9px] sm:text-[10px] font-medium font-sans">
+                        مشرف البرامج: <span class="font-bold">د/ محمد بسام القطيفي</span> &nbsp;|&nbsp; <span dir="ltr" class="font-mono tracking-wider">0556113943</span>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12 bg-white">
+        <!-- تم توحيد الشبكة لتكون 3 أعمدة (تعادل 6 مربعات)، المربع الأيمن يمتد ليأخذ مساحة مربعين -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            
+            <!-- القسم الأيمن: مربع كبير (يندمج ليأخذ مساحة صفين/مربعين) -->
+            <div class="lg:row-span-2 bg-[#2C4284] rounded-[24px] p-6 shadow-xl text-white flex flex-col h-full">
+                <h3 class="text-xl font-bold mb-5 pb-4 border-b border-white/20 flex items-center gap-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 text-health-accent opacity-90" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                    الأدلة والتعاميم والشروحات
+                </h3>
+                
+                <div class="flex flex-col">
+                    <!-- عنصر 1 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">دليل الفحص الاستكشافي</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1o44q9nF6ZoMLA_AcQk9qKMZtadzIq-Df/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 2 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">ملخص لمهام الكادر الصحي المنفذ</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1DYpxMVKBVuTzrFj8d5vQl7ke38Egf4vQ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 3 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">الحقيبة التدريبية لبرنامج الفحص الاستكشافي</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1IYZ1uJNAToT5RTamlFncCOEwWr5k5gJ-/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 4 (بدون رابط) -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 opacity-60 px-2">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/50 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">تعميم تنفيذ برنامج الفحص الاستكشافي</span>
+                        </div>
+                        <span class="shrink-0 bg-white/10 text-white/80 px-3 py-1.5 rounded-md text-[10px] font-bold border border-white/20">قريباً</span>
+                    </div>
+                    <!-- عنصر 5 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">فيديو طريقة تعبئة تقصي التاريخ المرضي للطالب عن طريق تطبيق صحتي</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/10njEslpVq5ptl5l7KF-J3lZt2oWgOoMX/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 6 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">صورة إشعار لولي الأمر اجراء الفحص الطالب على تطبيق صحتي</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1fXxwO0XJVRWTkxDEdb6P2AK1VwzXF0Zx/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 7 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">الخطة المشتركة للبرامج الصحية المدرسية</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1eYKLSwurNjD1YzEHzHNpqVdCuS_RtKrN/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 8 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">التقويم الدراسي 1448 هـ</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1pk-L138IJVtr_K4erQjZJUxNP2nku30p/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 9 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">الدليل الارشادي للحالات الطارئة والجسيمة في المدارس</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1XRYI7nnjViu3lsECVy2h6ZM59Kv9tUgg/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 10 -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-white/70 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">دليل جودة الهواء الداخلي في المدارس</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1J980EHkAeUubPUK8QA3cV8cklPDvUkHJ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-3 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors shadow-sm">
+                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                        </a>
+                    </div>
+                    <!-- عنصر 11 (بدون رابط) -->
+                    <div class="flex items-center justify-between py-3.5 border-b border-white/10 last:border-none gap-3 opacity-60 px-2">
+                        <div class="flex items-start gap-2.5">
+                            <svg class="w-5 h-5 text-green-400/80 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
+                            <span class="text-[13.5px] sm:text-sm font-medium leading-snug">ملف EXCEL الموحد لبيانات الطلبة</span>
+                        </div>
+                        <span class="shrink-0 bg-white/10 text-white/80 px-3 py-1.5 rounded-md text-[10px] font-bold border border-white/20">قريباً</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- المربع 1: نماذج خاصة بالفريق -->
+            <div class="bg-[#2C4284] rounded-[24px] p-6 shadow-xl text-white flex flex-col h-full">
+                <h3 class="text-lg font-bold mb-4 pb-3 border-b border-white/20 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-health-accent opacity-90" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                        نماذج خاصة بالفريق
+                    </h3>
+                    <div class="flex flex-col">
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">ورقة كشف الحضور والانصراف للفريق</span>
+                            <a href="https://drive.google.com/file/d/1hSdhPjZw0kfKAcLhTTm8TEcKZbb91zf7/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">ورقة انجاز المدرسة</span>
+                            <a href="https://drive.google.com/file/d/1zbM4-5flyG97tSDjFdY8rK29FhGTMx10/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 opacity-60 px-2">
+                            <span class="text-[13.5px] font-medium leading-snug">نموذج موافقة مبادرة صحة الفم والأسنان</span>
+                            <span class="shrink-0 bg-white/10 text-white/80 px-3 py-1.5 rounded-md text-[10px] font-bold border border-white/20">قريباً</span>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- المربع 2: المرحلة الثانوية والمتوسطة -->
+            <div class="bg-[#2C4284] rounded-[24px] p-6 shadow-xl text-white flex flex-col h-full">
+                <h3 class="text-lg font-bold mb-4 pb-3 border-b border-white/20 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-health-accent opacity-90" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222" /></svg>
+                        المرحلة الثانوية والمتوسطة
+                    </h3>
+                    <div class="flex flex-col">
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة تقصي التاريخ المرضي</span>
+                            <a href="https://drive.google.com/file/d/1Tz23QpoJYRE9iVTQgZkm8knprlNeBvBF/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة الفحص PDF</span>
+                            <a href="https://drive.google.com/file/d/1aW-Nup6QAsQ8xJT86xMztimS8Poubtl4/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة الفحص WORD</span>
+                            <a href="https://docs.google.com/document/d/1CGOyvsbn6Vi3TXrr1mf5J70nt52QqR-J/edit?usp=drive_link&ouid=100581549475005522486&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة تقييم الاكتئاب PHQ-A</span>
+                            <a href="https://drive.google.com/file/d/1Y8-ng-L9h0Yvg_o3mohL4vSbAxTKcbIV/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">آلية احتساب نتيجة تقييم الاكتئاب للطبيب</span>
+                            <a href="https://drive.google.com/file/d/1eW1H0wp9PcUecjLQZCZ03M_Vbf6oeR7G/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- المربع 3: المرحلة الابتدائية الصف الرابع -->
+            <div class="bg-[#2C4284] rounded-[24px] p-6 shadow-xl text-white flex flex-col h-full">
+                <h3 class="text-lg font-bold mb-4 pb-3 border-b border-white/20 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-health-accent opacity-90" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        المرحلة الابتدائية (الصف الرابع)
+                    </h3>
+                    <div class="flex flex-col">
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة تقصي التاريخ المرضي</span>
+                            <a href="https://drive.google.com/file/d/1Tz23QpoJYRE9iVTQgZkm8knprlNeBvBF/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة الفحص PDF</span>
+                            <a href="https://drive.google.com/file/d/1-8Oh6jjCc_C0wUuEafD5a8XPd_0meInC/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة الفحص WORD</span>
+                            <a href="https://docs.google.com/document/d/19Z3ivSHVELW5qtH3jnap2Aqna_OLtxFe/edit?usp=drive_link&ouid=100581549475005522486&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            <!-- المربع 4: المرحلة الابتدائية الصف الأول -->
+            <div class="bg-[#2C4284] rounded-[24px] p-6 shadow-xl text-white flex flex-col h-full">
+                <h3 class="text-lg font-bold mb-4 pb-3 border-b border-white/20 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-health-accent opacity-90" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        المرحلة الابتدائية (الصف الأول)
+                    </h3>
+                    <div class="flex flex-col">
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة تقصي التاريخ المرضي</span>
+                            <a href="https://drive.google.com/file/d/1Tz23QpoJYRE9iVTQgZkm8knprlNeBvBF/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة الفحص PDF</span>
+                            <a href="https://drive.google.com/file/d/1xmmoUYShcDHyPPkHyWmkJUilDbZEEWOV/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">استمارة الفحص WORD</span>
+                            <a href="https://docs.google.com/document/d/1XazqqLXlwm8c2GZUPi90CAhDe2gIWlZK/edit?usp=drive_link&ouid=100581549475005522486&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">معايير ترشيح تقييم فرط الحركة وتشتت الانتباه</span>
+                            <a href="https://drive.google.com/file/d/1LW2iLyQTgy61-IgLth6Q-SLxtSfxpIVW/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">صفحة نتيجة تقييم ADHD للطبيب الفاحص</span>
+                            <a href="https://drive.google.com/file/d/1RWR7_eq4MELZwhRNuQ-vuhjxq8frxMcq/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 hover:bg-white/5 px-2 rounded-lg transition-colors">
+                            <span class="text-[13.5px] font-medium leading-snug">نماذج فرط الحركة وتشتت الانتباه لولي الامر والمعلم</span>
+                            <a href="https://drive.google.com/file/d/1kb-LzRfED38QhXk5StPhe_XdiGcfA6Xc/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="shrink-0 bg-white text-[#2C4284] hover:bg-[#eef2ff] px-2.5 py-1.5 rounded-md text-[11px] font-bold flex items-center gap-1.5 transition-colors">
+                                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg> معاينة
+                            </a>
+                        </div>
+                        <div class="flex items-center justify-between py-3 border-b border-white/10 last:border-none gap-3 opacity-60 px-2">
+                            <span class="text-[13.5px] font-medium leading-snug">إرشادات إجراء فحص السمع</span>
+                            <span class="shrink-0 bg-white/10 text-white/80 px-3 py-1.5 rounded-md text-[10px] font-bold border border-white/20">قريباً</span>
+                        </div>
+                    </div>
+                </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
+
+
